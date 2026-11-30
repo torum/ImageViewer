@@ -231,7 +231,6 @@
   </data>
   <data name="Label_Show" xml:space="preserve">
     <value>Show</value>
-    <comment>not needed anymore</comment>
   </data>
   <data name="Label_ShowInFileManager" xml:space="preserve">
     <value>In File Manager</value>
@@ -265,6 +264,7 @@
   </data>
   <data name="Label_View" xml:space="preserve">
     <value>View</value>
+    <comment>not used at this time</comment>
   </data>
   <data name="String_OverrideDPIScaling" xml:space="preserve">
     <value>DPI Scaling ({0}%)</value>
