@@ -69,7 +69,7 @@ internal sealed partial class MainView : UserControl
         if (_viewModel.IsEffectFadeInAndOutOn)
         {
             var compositeTransition = new CompositePageTransition();
-            compositeTransition.PageTransitions.Add(new CustomFadeTransitionOnComposition(TimeSpan.FromMilliseconds(1000), _viewModel.IsEffectCrossfadeOn));
+            compositeTransition.PageTransitions.Add(new CustomFadeTransitionOnComposition(TimeSpan.FromMilliseconds(600), _viewModel.IsEffectCrossfadeOn));
             //compositeTransition.PageTransitions.Add(new CustomCompositorFadeTransition(TimeSpan.FromMilliseconds(1000), _viewModel.IsEffectCrossfadeOn));
             this.ImageTransitioningContentControl.PageTransition = compositeTransition;
         }
