@@ -315,8 +315,8 @@ internal sealed partial class MainWindow : Window
 
         if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))
         {
-            this.BackgroundLayerBorder.IsVisible = true;
-            this.BackgroundLayerBorder.Opacity = 0.5;
+            this.BackgroundLayerBorder.IsVisible = false;
+            this.BackgroundLayerBorder.Opacity = 0;
             this.ListBoxBackgroundLayerBorder.Opacity = 0;
 
             if (OperatingSystem.IsWindowsVersionAtLeast(10, 0, 1803))

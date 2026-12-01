@@ -3,8 +3,6 @@
         xmlns:vm="using:ImageViewer.ViewModels"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:views="clr-namespace:ImageViewer.Views"
-        xmlns:helper="clr-namespace:ImageViewer.Helpers"
         xmlns:mod="clr-namespace:ImageViewer.Models"
 		xmlns:props="clr-namespace:ImageViewer.Properties"
 		xmlns:ia="using:Xaml.Behaviors.Interactions.Animated"
@@ -454,7 +452,7 @@
 	<Grid x:Name="ClientAreaGrid" RowDefinitions="40,*" SizeChanged="ClientAreaGrid_SizeChanged">
 		<Border Grid.Row="0" Background="Transparent" WindowDecorationProperties.ElementRole="User"/>
 
-		<Border x:Name="BackgroundLayerBorder" Grid.Row="0" Grid.RowSpan="2" Background="#131313" Opacity="0" IsVisible="False"></Border>
+		<Border x:Name="BackgroundLayerBorder" Grid.Row="0" Grid.RowSpan="2" Background="#131313" Opacity="{OnPlatform Default=1, Linux=1, Windows=0}" IsVisible="{OnPlatform Default=True, Linux=True, Windows=False}"></Border>
 		<Grid Grid.Row="0" Grid.RowSpan="2" IsHitTestVisible="False">
 			<ContentControl x:Name="ContentFrame"/>
 		</Grid>
